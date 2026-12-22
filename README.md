@@ -2,7 +2,7 @@
 
 John Abanes (`jya9538`)
 
-Pure-Python / PyTorch code for multi-camera 14-keypoint 2D/3D body tracking of a Unitree G1 humanoid robot.
+Multi-camera 14-keypoint 2D/3D body tracking of a Unitree G1 humanoid robot.
 
 ![sample_tracking](docs/fig_montage.png)
 
