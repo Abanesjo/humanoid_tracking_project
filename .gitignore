@@ -1,0 +1,13 @@
+# Dataset (hosted on Hugging Face: Abanesjo/humanoid_tracking_dataset)
+dataset/
+
+# Generated training images, labels, checkpoints, and figures
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+.vscode/

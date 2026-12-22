@@ -1,0 +1,17 @@
+name: humanoid_tracking
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - scipy>=1.11
+  - pandas>=2.1
+  - pillow>=10.0
+  - matplotlib>=3.8
+  - scikit-learn>=1.4
+  - pip
+  - pip:
+      - torch>=2.4
+      - torchvision>=0.19
+      - huggingface_hub>=0.25
